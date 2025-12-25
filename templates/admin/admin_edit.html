@@ -1,0 +1,12 @@
+{% extends "base.html" %}
+{% block content %}
+
+<h3>Sửa sản phẩm</h3>
+
+<form method="post" style="max-width:400px">
+    <input name="name" value="{{ p[1] }}" class="form-control mb-2">
+    <input name="price" value="{{ p[2] }}" class="form-control mb-2">
+    <button class="btn btn-warning">Cập nhật</button>
+</form>
+
+{% endblock %}
